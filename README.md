@@ -26,7 +26,7 @@ re:Director enables you to redirect any domain simply by specifying where it sho
 - **Responsive Design**: easily manage your redirects, even with your phone on the go
 - and more upcoming!
 
-## Roamap
+## Roadmap
 
 - Public Facing Instances
   - [X] Authentication (since [v0.1.0](https://github.com/re-Director/re-director/releases/tag/0.1.0))
