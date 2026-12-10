@@ -57,6 +57,9 @@ spring:
         enabled: true
 
 server:
+  servlet:
+    session:
+      timeout: 30m
   tomcat:
     max-http-request-header-size: 8KB
     uri-encoding: UTF-8

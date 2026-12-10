@@ -1,5 +1,7 @@
 package de.jensknipper.redirector.auth.ratelimit;
 
+import static java.util.Objects.requireNonNull;
+
 import io.github.bucket4j.Bandwidth;
 import io.github.bucket4j.Bucket;
 import java.nio.charset.StandardCharsets;
@@ -7,8 +9,6 @@ import java.security.MessageDigest;
 import java.security.NoSuchAlgorithmException;
 import java.util.HexFormat;
 import org.springframework.cache.Cache;
-
-import static java.util.Objects.requireNonNull;
 
 public record RateLimitCache(Cache cache, Bandwidth limit) {
 

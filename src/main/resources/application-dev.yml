@@ -18,6 +18,11 @@ management:
     health:
       show-details: always
 
+server:
+  servlet:
+    session:
+      timeout: 4h
+
 gg:
   jte:
     developmentMode: true

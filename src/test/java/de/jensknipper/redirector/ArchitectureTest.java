@@ -85,8 +85,7 @@ class ArchitectureTest {
                     .classesShouldBePackagePrivate(ClassCriteria.nameMatching(".*(Test|IT)"))
                     .classesShouldNotBeAnnotatedWithDisabled()
                     .methodsShouldBePackagePrivate()
-                    // .methodsShouldContainAssertionsOrVerifications()
-                    // wait for playwright assertions to be integrated
+                    .methodsShouldContainAssertionsOrVerifications()
                     .methodsShouldNotBeAnnotatedWithDisabled()
                     .nestedClassesShouldBeAnnotatedWithNested()
                     .testsShouldBeExecutable()))

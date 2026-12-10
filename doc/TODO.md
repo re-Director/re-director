@@ -13,17 +13,14 @@
   - CSV import
 - better debug logging
 - write Documentation
-    - how to create redirects after installation
-    - how to use testing redirects feature
     - how to host behind reverse proxies: caddy, nginx
-    - how to configure authentication
-    - how to configure base url
 
 ## Medium Prio
 
 - password protection
-    - password min length - write a password validator - add tests
+    - password min length - write a password validator - add tests (MockMVC)
     - password change
+    - remember me checkbox
 - broken links checker
     - periodically check target for 4xx or 5xx status code
 
