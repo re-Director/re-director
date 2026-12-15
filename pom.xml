@@ -284,7 +284,7 @@
       <plugin>
         <groupId>org.liquibase</groupId>
         <artifactId>liquibase-maven-plugin</artifactId>
-        <version>5.0.4</version>
+        <version>5.0.5</version>
         <executions>
           <execution>
             <phase>generate-sources</phase>
